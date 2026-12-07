@@ -84,6 +84,17 @@
       "category": "Developer Tools"
     },
     {
+      "name": "formalizing-specs",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/CrackingShells/Pinion.git",
+        "path": "plugins/formalizing-specs"
+      },
+      "displayName": "Formalizing Specs",
+      "description": "Alpha. Turns a request into a formal Lean 4 spec that an implementer cannot misread, checked for existence and uniqueness before any code is written.",
+      "category": "Developer Tools"
+    },
+    {
       "name": "writing-prose",
       "source": {
         "source": "git-subdir",
