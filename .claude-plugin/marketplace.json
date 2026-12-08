@@ -150,6 +150,16 @@
       "category": "Productivity"
     },
     {
+      "name": "umbod",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CrackingShells/Umbod.git"
+      },
+      "displayName": "Umbod",
+      "description": "FSM-governed asynchronous delegated work between a principal and an agent, driven by the umbod CLI.",
+      "category": "Productivity"
+    },
+    {
       "name": "colgrep-mcp",
       "source": {
         "source": "url",
