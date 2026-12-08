@@ -64,6 +64,7 @@ playbook plugin.
 | `importing-design-figures` | Plumage | Turns a Claude Design figure or table into a print-quality image placed, undistorted, into a local document. |
 | `coining-neologisms` | Plumage | Coins a precise new word and its morphological family for a concept that lacks a compact name. |
 | `pdf-to-md` | Plumage | Converts digital-native PDFs into Markdown with figures embedded where they belong, using poppler and pandoc. |
+| `umbod` | Umbod | FSM-governed asynchronous delegated work between a principal and an agent, driven by the umbod CLI. |
 | `colgrep-mcp` | colgrep-mcp | Semantic and hybrid code search for coding agents, exposed as MCP tools backed by colgrep. |
 | `colgrep-mcp-dev` | colgrep-mcp | **Maintainer-only.** Maintainer skills for the colgrep-mcp repository (policy, campaign leadership, landing and release, stack traps). Not for end users. |
 | `murmuration` | Murmuration | A research team for Claude Code: a principal investigator and colleagues who explore, author claims and verify them independently. **Claude Code only** (macOS and Linux). |
