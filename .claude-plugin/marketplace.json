@@ -181,15 +181,18 @@
       "category": "Developer Tools"
     },
     {
-      "name": "murmuration",
+      "name": "murmuration-research",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/CrackingShells/Murmuration.git",
-        "path": "plugins/murmuration"
+        "path": "plugins/murmuration-research"
       },
-      "displayName": "Murmuration",
+      "displayName": "Murmuration Research",
       "description": "A research team for Claude Code: a principal investigator who follows what does not add up, and colleagues who explore, author claims and verify them independently. Claude Code only; macOS and Linux.",
       "category": "Productivity"
     }
-  ]
+  ],
+  "renames": {
+    "murmuration": "murmuration-research"
+  }
 }
