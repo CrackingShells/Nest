@@ -67,7 +67,12 @@ playbook plugin.
 | `umbod` | Umbod | FSM-governed asynchronous delegated work between a principal and an agent, driven by the umbod CLI. |
 | `colgrep-mcp` | colgrep-mcp | Semantic and hybrid code search for coding agents, exposed as MCP tools backed by colgrep. |
 | `colgrep-mcp-dev` | colgrep-mcp | **Maintainer-only.** Maintainer skills for the colgrep-mcp repository (policy, campaign leadership, landing and release, stack traps). Not for end users. |
-| `murmuration` | Murmuration | A research team for Claude Code: a principal investigator and colleagues who explore, author claims and verify them independently. **Claude Code only** (macOS and Linux). |
+| `murmuration-research` | Murmuration | A research team: a principal investigator and colleagues who explore, author claims and verify them independently. Agents, hooks and budgets run on Claude Code. |
+| `murmuration-software` | Murmuration | A software team: a lead who designs and integrates, implementers who build one roadmap leaf each, reviewers, and a design-time scout. Agents, hooks and budgets run on Claude Code. |
+
+`murmuration-research` was `murmuration` until its rename. The catalogue's `renames` map sends an
+install of `murmuration@cracking-shells` to the new name, and Claude Code rewrites the old key in
+`enabledPlugins`; keep that entry after everyone has moved (the map is append-only history).
 
 No entry here carries a `version`, `ref` or `sha`. Claude Code resolves each
 plugin's own `plugin.json` version and falls back to the source commit SHA

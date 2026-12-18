@@ -181,15 +181,29 @@
       "category": "Developer Tools"
     },
     {
-      "name": "murmuration",
+      "name": "murmuration-research",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/CrackingShells/Murmuration.git",
-        "path": "plugins/murmuration"
+        "path": "plugins/murmuration-research"
       },
-      "displayName": "Murmuration",
-      "description": "A research team for Claude Code: a principal investigator who follows what does not add up, and colleagues who explore, author claims and verify them independently. Claude Code only; macOS and Linux.",
+      "displayName": "Murmuration Research",
+      "description": "A research team for Claude Code: a principal investigator who follows what does not add up, and colleagues who explore, author claims and verify them independently. Agents, hooks and budgets run on Claude Code; the skills and the MCP server are portable to Agent Plugins 1.0 clients; Codex reads the same hooks through its trust review, not exercised live.",
       "category": "Productivity"
+    },
+    {
+      "name": "murmuration-software",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/CrackingShells/Murmuration.git",
+        "path": "plugins/murmuration-software"
+      },
+      "displayName": "Murmuration Software",
+      "description": "A software team for coding agents: a lead who designs and integrates, implementers who build one roadmap leaf each, reviewers who check it, and a design-time scout. Agents, hooks and budgets run on Claude Code; the skills and the MCP server are portable to Agent Plugins 1.0 clients; Codex reads the same hooks through its trust review, not exercised live.",
+      "category": "Developer Tools"
     }
-  ]
+  ],
+  "renames": {
+    "murmuration": "murmuration-research"
+  }
 }
